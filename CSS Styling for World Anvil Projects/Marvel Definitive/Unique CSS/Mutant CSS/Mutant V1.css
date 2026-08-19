@@ -119,6 +119,10 @@
   text-transform: capitalize;
 }
 
+.user-css .article-subheading {
+  color: var(--kr-gold) !important;
+}
+
 .user-css .dictionary-word-title strong {
   font-family: KRAKOAN !important;
   font-weight: 400 !important;
@@ -788,6 +792,70 @@
   background: var(--kr-ink) !important;
 }
 
+.user-css .dictionary-search-results {
+  color: var(--kr-ink) !important;
+  font-family: var(--kr-head) !important;
+}
+
+.user-css .dictionary-word {
+  margin: 1rem 0 !important;
+  padding: 1rem 1.1rem !important;
+  color: var(--kr-ink) !important;
+  border: 2px solid var(--kr-ink) !important;
+  border-left: 8px solid var(--kr-red) !important;
+  border-radius: 0 !important;
+  background: var(--kr-paper-deep) !important;
+  box-shadow: none !important;
+}
+
+.user-css .dictionary-word-title {
+  margin: 0 0 0.7rem !important;
+  padding: 0 0 0.45rem !important;
+  color: var(--kr-ink) !important;
+  border: 0 !important;
+  border-bottom: 4px solid var(--kr-ink) !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  font-family: var(--kr-head) !important;
+  font-weight: 900 !important;
+}
+
+.user-css .dictionary-word-title strong {
+  color: var(--kr-red) !important;
+  font-family: KRAKOANfan, KRAKOAN, sans-serif !important;
+  font-weight: 400 !important;
+}
+
+.user-css .dictionary-word-title span,
+.user-css .dictionary-word-description,
+.user-css .dictionary-word-edit-form {
+  color: var(--kr-ink) !important;
+  font-family: var(--kr-mono) !important;
+}
+
+.user-css .dictionary-word-description p {
+  margin: 0.4rem 0 !important;
+  color: var(--kr-ink) !important;
+}
+
+.user-css .dictionary-word a,
+.user-css .dictionary-word button,
+.user-css .dictionary-word .btn {
+  color: var(--kr-red) !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+}
+
+.user-css .dictionary-word a:hover,
+.user-css .dictionary-word a:focus,
+.user-css .dictionary-word button:hover,
+.user-css .dictionary-word button:focus,
+.user-css .dictionary-word .btn:hover,
+.user-css .dictionary-word .btn:focus {
+  color: #ffffff !important;
+  background: var(--kr-red) !important;
+}
+
 .user-css .rhea-family-tree {
   --rootNodeBg: var(--kr-paper);
   --rootNodeBorder: 2px solid var(--kr-ink);
@@ -841,7 +909,7 @@
   border: 0 !important;
   border-radius: 0 !important;
   background: var(--kr-red) !important;
-  font-family: var(--kr-head) !important;
+  font-family: KRAKOANfan, KRAKOAN, sans-serif !important;
   font-size: 0.78rem !important;
   font-weight: 900 !important;
   line-height: 1.05 !important;
@@ -895,6 +963,85 @@
   color: #ffffff;
   border-color: var(--kr-red);
   background: var(--kr-red);
+}
+
+.user-css .article-content-full-footer,
+.user-css #article-metadata,
+.user-css .article-metadata,
+.user-css #comments.row {
+  width: calc(100% - 48px) !important;
+  max-width: 1440px;
+  margin: 2rem auto !important;
+  padding: 1.5rem 1.8rem !important;
+  color: var(--kr-ink) !important;
+  border: 2px solid var(--kr-ink) !important;
+  border-left: 12px solid var(--kr-red) !important;
+  border-radius: 0 !important;
+  background: var(--kr-paper) !important;
+  box-shadow: none !important;
+}
+
+.user-css #article-metadata,
+.user-css .article-metadata {
+  border-left-color: var(--kr-gold) !important;
+}
+
+.user-css #comments.row {
+  border-top: 12px solid var(--kr-ink) !important;
+}
+
+.user-css #comments.row h2,
+.user-css #comments.row h3 {
+  display: block !important;
+  margin: 0 0 1.25rem !important;
+  padding: 0 0 0.55rem !important;
+  color: var(--kr-ink) !important;
+  border: 0 !important;
+  border-bottom: 7px solid var(--kr-ink) !important;
+  background: transparent !important;
+  font-family: var(--kr-head) !important;
+  font-size: 1.5rem !important;
+  font-weight: 900 !important;
+  letter-spacing: 0 !important;
+  text-transform: uppercase;
+}
+
+.user-css #comments.row h2::before,
+.user-css #comments.row h2::after {
+  display: none !important;
+}
+
+.user-css #comments.row textarea,
+.user-css #comments.row input[type="text"] {
+  color: var(--kr-ink) !important;
+  border: 2px solid var(--kr-ink) !important;
+  border-radius: 0 !important;
+  background: #ffffff !important;
+  box-shadow: none !important;
+  font-family: var(--kr-mono) !important;
+}
+
+.user-css #comments.row button,
+.user-css #comments.row input[type="submit"],
+.user-css #comments.row .btn {
+  color: #ffffff !important;
+  border: 2px solid var(--kr-ink) !important;
+  border-radius: 0 !important;
+  background: var(--kr-ink) !important;
+  box-shadow: none !important;
+  font-family: var(--kr-mono) !important;
+  font-weight: 700 !important;
+}
+
+.user-css #comments.row button:hover,
+.user-css #comments.row button:focus,
+.user-css #comments.row input[type="submit"]:hover,
+.user-css #comments.row input[type="submit"]:focus,
+.user-css #comments.row .btn:hover,
+.user-css #comments.row .btn:focus {
+  color: #ffffff !important;
+  border-color: var(--kr-red) !important;
+  background: var(--kr-red) !important;
 }
 
 @media only screen and (max-width: 991px) {
